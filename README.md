@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Aprendo rapido, construyo en publico y busco proyectos innovadores donde crecer de verdad.
+  Aprendo rapido, construyo en publico y trabajo en soluciones web, automatizacion e integraciones con impacto real.
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ Ultimamente estoy especialmente centrado en IA aplicada, agentes, automatizacion
 
 ## Proyecto destacado
 
-**opencode-skeleton-pruner**
+### opencode-skeleton-pruner
 
 Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee archivos grandes, generando un esqueleto compacto de funciones, clases y metodos antes de enviar el contenido completo.
 
@@ -34,7 +34,7 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 - Mejor uso de tokens
 - Soporte para TypeScript, JavaScript, Go, Python y PHP
 
-<a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">Ver repositorio</a>
+**Repositorio:** <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">github.com/apablosmarcos/opencode-skeleton-pruner</a>
 
 ## En lo que estoy poniendo el foco
 
@@ -46,11 +46,13 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 
 **Trabajo hoy con**
 
-`PHP` `Yii2` `Angular` `Node.js` `Python` `Go`
+- Stack: `PHP` `Yii2` `Angular` `Node.js` `Python` `Go`
+- Trabajo real: web, automatizacion, integraciones, backend, frontend y logica de negocio
 
 **Estoy explorando a fondo**
 
-`IA generativa` `RAG` `Agentes` `Automatizacion` `Agent harnesses`
+- Temas: `IA generativa` `RAG` `Agentes` `Automatizacion` `Agent harnesses`
+- En publico: comparto en LinkedIn lo que aprendo sobre agentes, IA aplicada y decisiones tecnicas
 
 ## Que tipo de trabajo quiero seguir haciendo
 
