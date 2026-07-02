@@ -5,13 +5,17 @@
 </p>
 
 <p align="center">
-  Aprendo rapido, construyo en publico y trabajo en soluciones web, automatizacion e integraciones con impacto real.
+  Busco proyectos innovadores donde seguir creciendo con tecnologias nuevas sin perder el foco en trabajo real: web, automatizacion e integraciones.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> ·
   <a href="https://github.com/apablosmarcos?tab=repositories">Proyectos</a> ·
   <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">Proyecto destacado</a>
+</p>
+
+<p align="center">
+  En <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> comparto lo que voy aprendiendo sobre agent harnesses, decisiones tecnicas, open source y tooling.
 </p>
 
 ---
@@ -48,6 +52,8 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 
 - Stack: `PHP` `Yii2` `Angular` `Node.js` `Python` `Go`
 - Trabajo real: web, automatizacion, integraciones, backend, frontend y logica de negocio
+
+---
 
 **Estoy explorando a fondo**
 
