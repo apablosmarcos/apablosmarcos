@@ -62,6 +62,6 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 
 Me motiva participar en productos y equipos donde pueda mezclar software real, aprendizaje rapido y tecnologias nuevas con impacto practico.
 
-Tambien me interesa compartir lo que voy aprendiendo sobre desarrollo, IA aplicada y herramientas para construir mejor.
+Tambien me interesa seguir aprendiendo, colaborar y participar en proyectos con tecnologia nueva y problemas interesantes.
 
 Para seguir lo que hago o conectar: <a href="https://github.com/apablosmarcos">GitHub</a>, <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> y <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">opencode-skeleton-pruner</a>.
