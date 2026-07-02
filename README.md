@@ -1,11 +1,11 @@
 <h1 align="center">Hola, soy Alvaro Pablos Marcos</h1>
 
 <p align="center">
-  <strong>Desarrollador full stack explorando IA aplicada, agentes y tecnologias nuevas</strong>
+  <strong>Aprendo rapido, construyo en publico y busco proyectos innovadores</strong>
 </p>
 
 <p align="center">
-  Busco proyectos innovadores donde seguir creciendo con tecnologias nuevas sin perder el foco en trabajo real: web, automatizacion e integraciones.
+  Desarrollador full stack en crecimiento, centrado en trabajo real: web, automatizacion, integraciones, IA aplicada y herramientas para desarrollo.
 </p>
 
 <p align="center">
@@ -66,4 +66,4 @@ Me motiva participar en productos y equipos donde pueda mezclar software real, a
 
 Tambien me interesa compartir lo que voy aprendiendo sobre desarrollo, IA aplicada y herramientas para construir mejor.
 
-Siempre abierto a aprender, colaborar y participar en proyectos con tecnologia nueva y problemas interesantes.
+Si te interesa conectar o ver lo que estoy haciendo: <a href="https://github.com/apablosmarcos">GitHub</a>, <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> y <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">opencode-skeleton-pruner</a>. Siempre abierto a aprender, colaborar y hablar de proyectos con tecnologia nueva.
