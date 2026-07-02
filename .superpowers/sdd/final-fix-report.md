@@ -20,4 +20,4 @@
 
 ## Commit hash
 
-- PENDING
+- `e038132` — `Polish profile README proof points`
