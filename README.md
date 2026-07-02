@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  En <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> comparto lo que voy aprendiendo sobre agent harnesses, decisiones tecnicas, open source y tooling.
+  En <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> comparto aprendizajes y decisiones tecnicas sobre agent harnesses, el desarrollo open source de opencode-skeleton-pruner y el tooling que voy probando.
 </p>
 
 ---
@@ -48,17 +48,15 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 - Herramientas para desarrollo
 - Sistemas full stack mantenibles
 
-**Trabajo hoy con**
+### Trabajo hoy con
 
 - Stack: `PHP` `Yii2` `Angular` `Node.js` `Python` `Go`
 - Trabajo real: web, automatizacion, integraciones, backend, frontend y logica de negocio
 
----
-
-**Estoy explorando a fondo**
+### Estoy explorando a fondo
 
 - Temas: `IA generativa` `RAG` `Agentes` `Automatizacion` `Agent harnesses`
-- En publico: comparto en LinkedIn lo que aprendo sobre agentes, IA aplicada y decisiones tecnicas
+- En publico: escribo sobre agent harnesses, decisiones tecnicas y el trabajo open source alrededor de opencode-skeleton-pruner
 
 ## Que tipo de trabajo quiero seguir haciendo
 
@@ -66,4 +64,4 @@ Me motiva participar en productos y equipos donde pueda mezclar software real, a
 
 Tambien me interesa compartir lo que voy aprendiendo sobre desarrollo, IA aplicada y herramientas para construir mejor.
 
-Si te interesa conectar o ver lo que estoy haciendo: <a href="https://github.com/apablosmarcos">GitHub</a>, <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> y <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">opencode-skeleton-pruner</a>. Siempre abierto a aprender, colaborar y hablar de proyectos con tecnologia nueva.
+Para seguir lo que hago o conectar: <a href="https://github.com/apablosmarcos">GitHub</a>, <a href="https://www.linkedin.com/in/%C3%A1lvaro-pablos-marcos-29b936328">LinkedIn</a> y <a href="https://github.com/apablosmarcos/opencode-skeleton-pruner">opencode-skeleton-pruner</a>.
