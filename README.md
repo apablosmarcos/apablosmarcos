@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Alvaro Pablos Marcos</h1>
 
 <p align="center">
-  <strong>Full Stack Developer explorando IA aplicada, agentes y tecnologias nuevas</strong>
+  <strong>Desarrollador full stack explorando IA aplicada, agentes y tecnologias nuevas</strong>
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@ Soy un desarrollador joven en una etapa de crecimiento muy intensa dentro del de
 
 Me interesa trabajar en proyectos innovadores, aprender tecnologias que todavia no he tocado y entender como se construyen sistemas utiles de verdad.
 
-Ultimamente estoy especialmente centrado en IA aplicada, agentes, automatizacion y tooling para developers.
+Ultimamente estoy especialmente centrado en IA aplicada, agentes, automatizacion y herramientas para desarrollo.
 
 ## Proyecto destacado
 
-### opencode-skeleton-pruner
+**opencode-skeleton-pruner**
 
 Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee archivos grandes, generando un esqueleto compacto de funciones, clases y metodos antes de enviar el contenido completo.
 
@@ -41,14 +41,14 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 - Agentes y agent harnesses
 - Arquitecturas RAG
 - Automatizacion asistida por LLMs
-- Tooling para developers
+- Herramientas para desarrollo
 - Sistemas full stack mantenibles
 
-## Trabajo hoy con
+**Trabajo hoy con**
 
 `PHP` `Yii2` `Angular` `Node.js` `Python` `Go`
 
-## Estoy explorando a fondo
+**Estoy explorando a fondo**
 
 `IA generativa` `RAG` `Agentes` `Automatizacion` `Agent harnesses`
 
@@ -57,7 +57,5 @@ Un plugin open source para OpenCode que reduce el ruido cuando un modelo lee arc
 Me motiva participar en productos y equipos donde pueda mezclar software real, aprendizaje rapido y tecnologias nuevas con impacto practico.
 
 Tambien me interesa compartir lo que voy aprendiendo sobre desarrollo, IA aplicada y herramientas para construir mejor.
-
-## Siempre abierto a aprender
 
 Siempre abierto a aprender, colaborar y participar en proyectos con tecnologia nueva y problemas interesantes.
